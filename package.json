@@ -1,0 +1,7 @@
+{
+  "name": "geethanjali-college-canteen",
+  "version": "1.0.0",
+  "description": "Simple college canteen billing app using Node.js built-in modules",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "event-loop-demo": "node eventLoopDemo.js"}
+}

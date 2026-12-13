@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1797176817312",
+    "studentName": "Magggie",
+    "items": [
+      {
+        "id": 1,
+        "name": "Veg Biryani",
+        "price": 120,
+        "quantity": 1
+      },
+      {
+        "id": 2,
+        "name": "Masala Dosa",
+        "price": 60,
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "name": "Tea",
+        "price": 15,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 195,
+    "gst": 9.75,
+    "total": 204.75,
+    "createdAt": "2026-12-13T15:46:57.312Z"
+  }
+]
